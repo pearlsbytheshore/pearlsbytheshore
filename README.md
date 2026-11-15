@@ -6,7 +6,9 @@
 <p align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?
                                                          <div align="center"> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Merriweather+Code&weight=100&size=19&pause=1000&color=898989&width=435&lines=%22you+still+playing+the+righteous+hero+?%22;%22shut+your+mouth+and+just+fight.%22" alt="Typing SVG" /></a>
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?
-   crds: saigonopafu on x
+                                      
+   [crds: saigonopafu on x](https://www.google.com/goto?url=CAESXgHEIkXXjCnOVgGC4u3f1XR-ByVXlMmjKu2v-pUFy2qaqqw3Z-JWhEdqpeX8eFcqhHoOWpRv7W6grUXxqlbnjnWZi2DR9PUYBxTlwhdU44xJQ1xE5z4VMgQNyoipnG8&gsessionid=InEKaqcq24di5vbmKYPQWfkaQxAaU1H7PCFDqbPYDXWHBAfcgbcNPA)
+   
    <div align="center">
    <img src="https://komarev.com/ghpvc/?username=pearlsbytheshore&color=CBCBCB&style=plastic-square&label=eyeballs" alt="Profile Views">
   <div align="center">
