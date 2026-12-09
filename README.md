@@ -12,7 +12,7 @@
    <div align="center">
    <img src="https://komarev.com/ghpvc/?username=pearlsbytheshore&color=CBCBCB&style=plastic-square&label=eyeballs" alt="Profile Views">
   <div align="center">
-i kin mimi (and Ribbit and Toph)😀 doubles feel free to int!^^
+i kin mimi, Ribbit, Toph,and Go-tak 😀 doubles feel free to int!^^
      <div align="center">
 plz note that I only friend someone if I've grown comfortable with their presence and have talked to them for some time! ^^
  <div align="center">
