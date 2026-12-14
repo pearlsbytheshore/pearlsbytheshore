@@ -16,8 +16,6 @@ i kin mimi, Ribbit, Toph,and Go-tak 😀 doubles feel free to int!^^
      <div align="center">
 plz note that I only friend someone if I've grown comfortable with their presence and have talked to them for some time! ^^
  <div align="center">
-If we don't talk anymore it is likely that I will unfriend you, please do not take it to offense!
- <div align="center">
 plz iwec if ur under 11 and over 25 yrs 
  <div align="center">
                                                   ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔
