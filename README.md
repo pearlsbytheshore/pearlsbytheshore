@@ -2,7 +2,7 @@
 
 [˖°𓇼atabook˖°𓇼](https://pexrlsbytheshore.atabook.org/)
 <div align="center">
-                                                       font=Merriweather+Code&weight=100&size=19&pause=1000&color=898989&width=435&lines=%22you+still+playing+the+righteous+hero+?%22;%22shut+your+mouth+and+just+fight.%22" alt="Typing SVG" /></a>
+                                                       
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?
                                   
    <div align="center">
