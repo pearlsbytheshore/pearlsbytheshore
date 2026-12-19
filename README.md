@@ -2,8 +2,7 @@
 
 [˖°𓇼atabook˖°𓇼](https://pexrlsbytheshore.atabook.org/)
 <div align="center">
-                                                       
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?
+                                                      
                                   
    <div align="center">
    <img src="https://komarev.com/ghpvc/?username=pearlsbytheshore&color=CBCBCB&style=plastic-square&label=eyeballs" alt="Profile Views">
