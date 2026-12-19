@@ -3,7 +3,8 @@
 [˖°𓇼atabook˖°𓇼](https://pexrlsbytheshore.atabook.org/)
 <div align="center">
                                                       
-                                  
+<img src="https://i.pinimg.com/736x/ad/e5/02/ade5021cf191c4e2e54af0311568874a.jpg" alt="Story pin image"/><img width="736" height="610"/>
+                   
    <div align="center">
    <img src="https://komarev.com/ghpvc/?username=pearlsbytheshore&color=CBCBCB&style=plastic-square&label=eyeballs" alt="Profile Views">
   <div align="center">
